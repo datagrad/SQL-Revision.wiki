@@ -33,20 +33,25 @@ The table is a collection of records and their information in a single view.
 Used for creating the table.
 
 `CREATE TABLE table_name`
+
 `column_name1 data_type(size),`
+
 `column_name2 data_type(size),`
+
 `column_name3 data_type(size),`
 
 # ALTER
 ALTER table is used for modifying the existing table object in the database.
 
 `ALTER TABLE table_name`
+
  `ADD column_name datatype`
 
 OR
 
 
 `ALTER TABLE table_name`
+
 `DROP COLUMN column_name`
 
 
@@ -58,4 +63,5 @@ The DISTINCT statement is used with the SELECT statement. If the record contains
 Syntax:
 
 `SELECT DISTINCT column_name(s)`
+
  `FROM table_name;`
