@@ -8,6 +8,8 @@ The table is a collection of records and their information in a single view.
 # 3. What are the different types of statements supported by SQL?
 
 **1. DDL (Data Definition Language)**: It is used to define the database structure such as tables. It includes three statements such as CREATE, ALTER, and DROP.
+> CREATE
+> ALTER
 
 **2. DML (Data Manipulation Language)**: These statements are used to manipulate the data in records. Commonly used DML statements are INSERT, UPDATE, and DELETE.
 
