@@ -62,6 +62,6 @@ The DISTINCT statement is used with the SELECT statement. If the record contains
 
 Syntax:
 
-`SELECT DISTINCT column_name(s)`
-
- `FROM table_name;`
+`SELECT DISTINCT column_name(s)
+ 
+ FROM table_name;`
