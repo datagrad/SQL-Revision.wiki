@@ -12,9 +12,21 @@ The table is a collection of records and their information in a single view.
 
 > ALTER
 
+> DROP
+
 **2. DML (Data Manipulation Language)**: These statements are used to manipulate the data in records. Commonly used DML statements are INSERT, UPDATE, and DELETE.
 
+> INSERT
+
+> UPDATE
+
+> DELETE
+
 **3. DCL (Data Control Language)**: These statements are used to set privileges such as GRANT and REVOKE database access permission to the specific user.
+> GRANT
+
+> REVOKE
+
 
 Some of the DDL Commands are listed below:
 
