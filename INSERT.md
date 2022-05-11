@@ -1,8 +1,9 @@
 # INSERT Statement
+
 ```
 USE Sakila;
 ```
-
+Create a Sample Table:
 ```
 CREATE TABLE Actor_trial (
   actor_id smallint(5) unsigned NOT NULL AUTO_INCREMENT,
