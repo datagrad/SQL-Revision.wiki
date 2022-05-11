@@ -1,12 +1,10 @@
 # INSERT Statement
-
 ```
 USE Sakila;
 ```
 
-### Create a Sample Table
 ```
-CREATE TABLE ActorSample (
+CREATE TABLE Actor_trial (
   actor_id smallint(5) unsigned NOT NULL AUTO_INCREMENT,
   first_name varchar(45) NOT NULL,
   last_name varchar(45) NULL,
@@ -15,117 +13,68 @@ CREATE TABLE ActorSample (
   PRIMARY KEY (actor_id)
 );
 ```
+# Insert Single Row
 
-## Insert Single Row
-```
-INSERT INTO sakila.actorsample (first_name,last_name,last_update)
-VALUES ('Pinal','Dave','2013-04-15');
-```
+* Type 1
 
-### Check Data
 ```
-
-SELECT *
-FROM ActorSample;
+INSERT INTO sakila.Actor_trial (first_name,last_name,last_update)
+VALUES ('Kamal','Kumar','2013-04-15');
 ```
 
+* Type 2
+```
+INSERT INTO sakila.Actor_trial 
+VALUES (DEFAULT,'Akshay','Kumar','2013-04-16');
+```
+* Type 3
+```
+INSERT INTO sakila.Actor_trial (first_name,last_name)
+VALUES ('Amitabh','Bachan');
+```
+-- Last_updated column takes the default value in above case
 
-## Insert Single Row
+```
+INSERT INTO sakila.Actor_trial (first_name)
+VALUES ('Kamal');
 ```
 
-INSERT INTO sakila.actorsample 
-VALUES (DEFAULT,'Nupur','Dave','2013-04-16');
+```
+-- Error as First Name is restricted to "NOT NULL"
+INSERT INTO sakila.Actor_trial (last_name)
+VALUES ('Kumar');
 ```
 
-
-### Check Data
 ```
-
-SELECT *
-FROM ActorSample;
+INSERT INTO sakila.Actor_trial (first_name,last_name,last_update)
+VALUES ('Amir',NULL,DEFAULT);
 ```
-
-
-
-## Insert Single Row
-```
-
-INSERT INTO sakila.actorsample (first_name,last_name)
-VALUES ('Pinal','Dave');
-```
-
-### Check Data
-```
-
-SELECT *
-FROM ActorSample;
-```
-
-
-### Insert Single Row
-```
-
-INSERT INTO sakila.actorsample (first_name)
-VALUES ('Pinal');
-```
-
-
--- Check Data
-SELECT *
-FROM ActorSample;
-
--- Insert Single Row
--- Error
-INSERT INTO sakila.actorsample (last_name)
-VALUES ('Dave');
--- Check Data
-SELECT *
-FROM ActorSample;
-
--- Insert Single Row
-INSERT INTO sakila.actorsample (first_name,last_name,last_update)
-VALUES ('Pinal',NULL,DEFAULT);
--- Check Data
-SELECT *
-FROM ActorSample;
-
 
 -- --------------------------------------
 ## Insert Multiple Values
 -- --------------------------------------
+
+```
+INSERT INTO sakila.Actor_trial (first_name,last_name,last_update)
+VALUES 	('Kamal','Kumar','2007-02-12'),
+		('Rhul','Roy','2015-12-31'),
+		('Rajat','Kapoor','2011-11-21');
 ```
 
-INSERT INTO sakila.actorsample (first_name,last_name,last_update)
-VALUES 	('Pinal','Dave','2013-04-17'),
-	('Nupur','Dave','2013-04-18'),
-	('Shaivi','Dave','2013-04-19');
+-- --------------------------------------
+# Insert Using Subquery
+-- --------------------------------------
 ```
-
-### Check Data
-```
-SELECT *
-FROM ActorSample;
-```
-
-
-## Insert using Subquery
-```
-INSERT INTO sakila.actorsample (first_name,last_name,last_update)
+INSERT INTO sakila.Actor_trial (first_name,last_name,last_update)
 SELECT first_name,last_name,last_update
 FROM actor
 WHERE first_name = 'Nick';
 ```
 
-### Check Data
-```
-SELECT *
-FROM ActorSample;
-```
 
+## Clean up the data
 
-## Clean up
 ```
-DROP TABLE ActorSample;
+DROP TABLE Actor_trial;
 ```
-
 
