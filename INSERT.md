@@ -13,7 +13,9 @@ CREATE TABLE Actor_trial (
   PRIMARY KEY (actor_id)
 );
 ```
-# Insert Single Row
+-- --------------------------------------
+## Insert Single Row
+-- --------------------------------------
 
 * Type 1
 
@@ -62,7 +64,7 @@ VALUES 	('Kamal','Kumar','2007-02-12'),
 ```
 
 -- --------------------------------------
-# Insert Using Subquery
+## Insert Using Subquery
 -- --------------------------------------
 ```
 INSERT INTO sakila.Actor_trial (first_name,last_name,last_update)
@@ -71,8 +73,9 @@ FROM actor
 WHERE first_name = 'Nick';
 ```
 
-
+-- --------------------------------------
 ## Clean up the data
+-- --------------------------------------
 
 ```
 DROP TABLE Actor_trial;
